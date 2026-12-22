@@ -1,0 +1,4 @@
+.ipynb_checkpoints/*
+.venv/*car_drive_video.mp4
+weights/
+*.pt
